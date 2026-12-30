@@ -1,0 +1,4 @@
+/*
+Modify the above function in the previous problem to be CountGeneral which takes the
+array as a parameter and counts occurrences of every number in the array and prints i
+ */
